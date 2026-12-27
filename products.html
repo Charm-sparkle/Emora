@@ -1,12 +1,198 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Shop — Emora</title><link rel="stylesheet" href="styles.css"><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet"></head>
-<body><header class="site-header"><a class="wordmark" href="index.html">emora<span>.</span></a><nav><a href="index.html">Home</a><a class="active" href="products.html">Shop</a><a href="profile.html">My profile</a></nav><a class="header-cta" href="profile.html">Your space <span>↗</span></a><button class="menu-toggle" aria-label="Open menu">☰</button></header>
-<main><section class="shop-hero"><p class="eyebrow"><span class="eyebrow-line"></span> THE EMORA COLLECTION</p><h1>Objects with<br><em>feeling.</em></h1><p>Pieces inspired by the things happening beneath the surface.</p><div class="shop-count">THE COLLECTION <span>—</span>  YOUR NEXT FAVOURITE THING</div></section>
-<section class="shop-area"><aside class="filters"><p class="filter-label">BROWSE BY</p><button class="filter-button selected" data-filter="all">All pieces <span>—</span></button><button class="filter-button" data-filter="jewellery">Jewellery <span>01</span></button><button class="filter-button" data-filter="clothing">Clothing <span>02</span></button><div class="filter-divider"></div><p class="filter-label">BROWSE BY FEELING</p><button class="filter-button mood-filter" data-mood="calm">Calm</button><button class="filter-button mood-filter" data-mood="bold">Bold</button><button class="filter-button mood-filter" data-mood="soft">Soft</button><button class="filter-button mood-filter" data-mood="curious">Curious</button><p class="filter-hint">New pieces will find their place here. Stay curious.</p></aside>
-<div class="products-content"><div class="products-toolbar"><span id="results-label">A collection in the making</span><span>DESIGNED WITH FEELING ✳</span></div><div class="product-grid" id="product-grid">
-<article class="product-card" data-category="clothing" data-mood="calm"><div <img src="IMG-20261226-WA0001.jpg"><span class="placeholder-mark">♡</span><span class="placeholder-label">YOUR DESIGN<br>GOES HERE</span><span class="image-index">03 / CLOTHING</span></div><div class="product-meta"><div><h3>Cotton T-shirt</h3><p>Sadness</p></div><span class="price">₹179 —</span></div></article>
-<article class="product-card" data-category="clothing" data-mood="anger"><div class="product-image placeholder sage"><span class="placeholder-mark">✧</span><span class="placeholder-label">YOUR DESIGN<br>GOES HERE</span><span class="image-index">04 / CLOTHING</span></div><div class="product-meta"><div><h3>Black T-shirt</h3><p>Anger</p></div><span class="price">₹199 —</span></div></article>
-<article class="product-card" data-category="clothing" data-mood="happy"><div class="product-image placeholder peach"><span class="placeholder-mark">∞</span><span class="placeholder-label">YOUR DESIGN<br>GOES HERE</span><span class="image-index">05 / CLOTHING</span></div><div class="product-meta"><div><h3>Black crop top</h3><p>Anxiety</p></div><span class="price">₹179 —</span></div></article>
-<article class="product-card" data-category="clothing" data-mood="anxious"><div class="product-image placeholder blue"><span class="placeholder-mark">✳</span><span class="placeholder-label">YOUR DESIGN<br>GOES HERE</span><span class="image-index">06 / CLOTHING</span></div><div class="product-meta"><div><h3>Baggy T-shirt</h3><p>Joy</p></div><span class="price">₹199 —</span></div></article>
-</div><div class="empty-state" id="empty-state" hidden>No pieces in this feeling just yet. Try another filter.</div></div></section></main>
-<footer class="footer"><a class="wordmark" href="index.html">emora<span>.</span></a><p>Made for every version of you.</p><div class="footer-links"><a href="index.html">Home</a><a href="profile.html">My profile</a><a href="mailto:hello@emora.example">Get in touch</a></div><small>© 2026 Emora. A work in progress, just like us.</small></footer><script src="script.js"></script></body></html>
+<!DOCTYPE html><html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop — Emora</title><link rel="stylesheet" href="styles.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&display=swap" rel="stylesheet">
+
+</head><body><header class="site-header">
+    <a class="wordmark" href="index.html">emora<span>.</span></a><nav>
+    <a href="index.html">Home</a>
+    <a class="active" href="products.html">Shop</a>
+    <a href="profile.html">My profile</a>
+</nav>
+
+<a class="header-cta" href="profile.html">Your space <span>↗</span></a>
+
+<button class="menu-toggle" aria-label="Open menu">☰</button>
+
+</header><main><section class="shop-hero">
+
+    <p class="eyebrow">
+        <span class="eyebrow-line"></span>
+        THE EMORA COLLECTION
+    </p>
+
+    <h1>Objects with<br><em>feeling.</em></h1>
+
+    <p>Pieces inspired by the things happening beneath the surface.</p>
+
+    <div class="shop-count">
+        THE COLLECTION <span>—</span> YOUR NEXT FAVOURITE THING
+    </div>
+
+</section>
+
+
+<section class="shop-area">
+
+    <aside class="filters">
+
+        <p class="filter-label">BROWSE BY</p>
+
+        <button class="filter-button selected" data-filter="all">
+            All pieces <span>—</span>
+        </button>
+
+        <button class="filter-button" data-filter="jewellery">
+            Jewellery <span>01</span>
+        </button>
+
+        <button class="filter-button" data-filter="clothing">
+            Clothing <span>02</span>
+        </button>
+
+        <div class="filter-divider"></div>
+
+        <p class="filter-label">BROWSE BY FEELING</p>
+
+        <button class="filter-button mood-filter" data-mood="calm">Calm</button>
+        <button class="filter-button mood-filter" data-mood="bold">Bold</button>
+        <button class="filter-button mood-filter" data-mood="soft">Soft</button>
+        <button class="filter-button mood-filter" data-mood="curious">Curious</button>
+
+        <p class="filter-hint">
+            New pieces will find their place here. Stay curious.
+        </p>
+
+    </aside>
+
+
+    <div class="products-content">
+
+        <div class="products-toolbar">
+            <span id="results-label">A collection in the making</span>
+            <span>DESIGNED WITH FEELING ✳</span>
+        </div>
+
+
+        <div class="product-grid" id="product-grid">
+
+
+            <!-- PRODUCT 1: YOUR UPLOADED IMAGE -->
+
+            <article class="product-card" data-category="clothing" data-mood="soft">
+
+                <div class="product-image">
+                    <img src="IMG-20261226-WA0001.jpg" alt="Sadness Cotton T-shirt">
+                    <span class="image-index">03 / CLOTHING</span>
+                </div>
+
+                <div class="product-meta">
+                    <div>
+                        <h3>Cotton T-shirt</h3>
+                        <p>Sadness</p>
+                    </div>
+
+                    <span class="price">₹179 —</span>
+                </div>
+
+            </article>
+
+
+
+            <!-- PRODUCT 2: PLACEHOLDER -->
+
+            <article class="product-card" data-category="clothing" data-mood="bold">
+
+                <div class="product-image placeholder sage">
+                    <span class="placeholder-mark">✧</span>
+                    <span class="placeholder-label">YOUR DESIGN<br>GOES HERE</span>
+                    <span class="image-index">04 / CLOTHING</span>
+                </div>
+
+                <div class="product-meta">
+                    <div>
+                        <h3>Black T-shirt</h3>
+                        <p>Anger</p>
+                    </div>
+
+                    <span class="price">₹199 —</span>
+                </div>
+
+            </article>
+
+
+
+            <!-- PRODUCT 3: PLACEHOLDER -->
+
+            <article class="product-card" data-category="clothing" data-mood="curious">
+
+                <div class="product-image placeholder peach">
+                    <span class="placeholder-mark">∞</span>
+                    <span class="placeholder-label">YOUR DESIGN<br>GOES HERE</span>
+                    <span class="image-index">05 / CLOTHING</span>
+                </div>
+
+                <div class="product-meta">
+                    <div>
+                        <h3>Black Crop Top</h3>
+                        <p>Anxiety</p>
+                    </div>
+
+                    <span class="price">₹179 —</span>
+                </div>
+
+            </article>
+
+
+
+            <!-- PRODUCT 4: PLACEHOLDER -->
+
+            <article class="product-card" data-category="clothing" data-mood="calm">
+
+                <div class="product-image placeholder blue">
+                    <span class="placeholder-mark">✳</span>
+                    <span class="placeholder-label">YOUR DESIGN<br>GOES HERE</span>
+                    <span class="image-index">06 / CLOTHING</span>
+                </div>
+
+                <div class="product-meta">
+                    <div>
+                        <h3>Baggy T-shirt</h3>
+                        <p>Joy</p>
+                    </div>
+
+                    <span class="price">₹199 —</span>
+                </div>
+
+            </article>
+
+
+        </div>
+
+
+        <div class="empty-state" id="empty-state" hidden>
+            No pieces in this feeling just yet. Try another filter.
+        </div>
+
+    </div>
+
+</section>
+
+</main><footer class="footer"><a class="wordmark" href="index.html">emora<span>.</span></a>
+
+<p>Made for every version of you.</p>
+
+<div class="footer-links">
+    <a href="index.html">Home</a>
+    <a href="profile.html">My profile</a>
+    <a href="mailto:hello@emora.example">Get in touch</a>
+</div>
+
+<small>© 2026 Emora. A work in progress, just like us.</small>
+
+</footer><script src="script.js"></script></body>
+</html>
